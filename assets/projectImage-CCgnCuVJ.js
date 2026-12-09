@@ -1,0 +1,1 @@
+function e(e){return e?.trim()||`/src/assets/images/hero_sorena_masonry_1796388495669.jpg`}export{e as t};
